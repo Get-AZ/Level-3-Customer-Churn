@@ -1,0 +1,3 @@
+model,customerid_excluded,accuracy,precision,recall,f1,roc_auc,tn,fp,fn,tp,status
+Random Forest,true,0.9992233009708738,0.9986895986895987,0.9996720773897361,0.9991805965257292,0.9999971447116285,6768,8,2,6097,experimental_not_production
+

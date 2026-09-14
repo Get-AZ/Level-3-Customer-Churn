@@ -1,0 +1,7 @@
+dimension,role,groups,largest_error_rate_gap,diagnostic_trigger_over_0_05,interpretation
+Gender,FAIRNESS,2,0.002614,false,diagnostic_only
+Age Band,FAIRNESS,6,0.002786,false,diagnostic_only
+Subscription Type,OPERATIONAL,3,0.001313,false,operational_diagnostic
+Contract Length,OPERATIONAL,3,0.001638,false,operational_diagnostic
+Tenure Band,OPERATIONAL,6,0.009056,false,operational_diagnostic
+

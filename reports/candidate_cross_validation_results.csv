@@ -1,0 +1,5 @@
+cv_rank,model,mean_cv_f1,std_cv_f1,mean_cv_roc_auc
+1,Random Forest,0.9988313725,0.0003345829,0.9999741350
+2,Decision Tree,0.9983399896,0.0004070990,0.9984320051
+3,Logistic Regression,0.8184601371,0.0051035641,0.9044907463
+

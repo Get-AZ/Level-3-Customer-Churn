@@ -1,0 +1,17 @@
+rank,transformed_feature,importance,cumulative_importance
+1,num__Payment Delay,0.4279791125,0.4279791125
+2,num__Support Calls,0.1304412562,0.5584203687
+3,num__Tenure,0.0963359769,0.6547563456
+4,num__Usage Frequency,0.0932779526,0.7480342982
+5,cat__Contract Length_Monthly,0.0541209643,0.8021552625
+6,cat__Gender_Female,0.0524014073,0.8545566697
+7,num__Age,0.0520142412,0.9065709109
+8,cat__Gender_Male,0.0490899194,0.9556608304
+9,num__Total Spend,0.0309422481,0.9866030784
+10,cat__Contract Length_Annual,0.0095110187,0.9961140971
+11,cat__Subscription Type_Basic,0.0031321979,0.9992462950
+12,num__Last Interaction,0.0003700213,0.9996163164
+13,cat__Subscription Type_Premium,0.0001514649,0.9997677812
+14,cat__Contract Length_Quarterly,0.0001435416,0.9999113228
+15,cat__Subscription Type_Standard,0.0000886772,1.0000000000
+

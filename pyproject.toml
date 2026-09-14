@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "level3-customer-churn"
+version = "0.1.0"
+description = "Reproducible CustomerID-excluded churn experiment and governance documentation"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=2.0,<3",
+  "pandas>=2.2,<3",
+  "scikit-learn>=1.6,<2",
+  "joblib>=1.4,<2",
+]
+
