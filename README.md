@@ -1,3 +1,5 @@
+![Level 3 Customer Churn](./Level%203.png?raw=true)
+
 # Level 3 Customer Churn Classification
 
 This repository presents a reproducible reference implementation and governed evidence package for a historical customer-churn classification project. It separates the preserved historical reconstruction from a later experimental model trained without `CustomerID`.
