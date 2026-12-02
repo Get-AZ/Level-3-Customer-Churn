@@ -4,6 +4,34 @@
 
 This repository presents a reproducible reference implementation and governed evidence package for a historical customer-churn classification project. It separates the preserved historical reconstruction from a later experimental model trained without `CustomerID`.
 
+## System Architecture
+
+```mermaid
+flowchart TD
+  N1["Authorized churn data"]
+  N2["Historical reconstruction"]
+  N3["Reproduction evidence"]
+  N4["Exclude CustomerID"]
+  N5["Training partition"]
+  N6["Stratified cross-validation"]
+  N7["Selected Random Forest"]
+  N8["Held-out partition"]
+  N9["Final evaluation"]
+  N10["Aggregate reports"]
+  N1 --> N2
+  N2 --> N3
+  N1 --> N4
+  N4 --> N5
+  N5 --> N6
+  N6 --> N7
+  N4 --> N8
+  N8 --> N9
+  N7 --> N9
+  N9 --> N10
+```
+
+The historical reconstruction and isolated exclusion experiment retain distinct evidence. The holdout is used after candidate selection.
+
 ## Certified Results
 
 The historical tuned Random Forest reproduced held-out F1 of 0.997949 and ROC-AUC of 0.999988. Its original final-selection rationale was not documented.
