@@ -8,26 +8,20 @@ This repository presents a reproducible reference implementation and governed ev
 
 ```mermaid
 flowchart TD
-  N1["Authorized customer churn dataset"]
-  N2["Reconstruct the historical Random Forest workflow"]
-  N3["Preserve historical reproduction metrics"]
-  N4["Remove CustomerID for the remediation experiment"]
-  N5["Partition the experiment data"]
-  N6["Compare classifiers using five-fold stratified cross-validation"]
-  N7["Select the Random Forest by mean CV F1"]
-  N8["Evaluate the selected model on the held-out partition"]
-  N9["Publish aggregate evaluation reports"]
-  N10["Reserve the held-out partition"]
+  N1["`**Start with authorized churn data**
+The project uses an authorized dataset for two documented experiments.`"]
+  N2["`**Reconstruct the historical model**
+The historical Random Forest run preserves its own reproduction metrics.`"]
+  N3["`**Prepare the CustomerID exclusion experiment**
+The project removes CustomerID and reserves a separate holdout.`"]
+  N4["`**Select a model on training data**
+Five-fold stratified cross-validation compares three classifiers, and Random Forest has the highest mean F1.`"]
+  N5["`**Evaluate the selected Random Forest**
+The reserved holdout supplies final metrics for the remediation report.`"]
   N1 --> N2
-  N2 --> N3
-  N1 --> N4
+  N1 --> N3
+  N3 --> N4
   N4 --> N5
-  N5 --> N6
-  N6 --> N7
-  N7 --> N8
-  N8 --> N9
-  N5 --> N10
-  N10 --> N8
 ```
 
 The historical reconstruction and the CustomerID exclusion experiment produce separate evidence. In the remediation branch, Logistic Regression, Decision Tree, and Random Forest compete on the training partition. The selected model is evaluated on the holdout after selection. Excluding CustomerID addresses that feature specifically. The remaining risk of leakage still requires independent validation.
