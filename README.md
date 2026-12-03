@@ -6,9 +6,31 @@ This repository presents a reproducible reference implementation and governed ev
 
 ## System Architecture
 
-![Level 3 Customer Churn system architecture](docs/readme-system-architecture.svg)
+```mermaid
+flowchart TD
+  N1["Authorized churn data"]
+  N2["Historical reconstruction"]
+  N3["Reproduction evidence"]
+  N4["Exclude CustomerID"]
+  N5["Training partition"]
+  N6["Stratified cross-validation"]
+  N7["Selected Random Forest"]
+  N8["Held-out partition"]
+  N9["Final evaluation"]
+  N10["Aggregate reports"]
+  N1 --> N2
+  N2 --> N3
+  N1 --> N4
+  N4 --> N5
+  N5 --> N6
+  N6 --> N7
+  N4 --> N8
+  N8 --> N9
+  N7 --> N9
+  N9 --> N10
+```
 
-The historical reconstruction and the CustomerID exclusion experiment produce separate evidence. In the remediation branch, Logistic Regression, Decision Tree, and Random Forest compete on the training partition. The selected model is evaluated on the holdout after selection. Excluding CustomerID addresses that feature specifically. The remaining risk of leakage still requires independent validation.
+The historical reconstruction and isolated exclusion experiment retain distinct evidence. The holdout is used after candidate selection.
 
 ## Certified Results
 
